@@ -9,6 +9,7 @@ Lesson Overview: In this lesson, we are going to discuss types of ANNs and Recur
 In class programming:
 
 Save the model and use the saved model to predict on new text data (ex, “A lot of good things are happening. We are respected again throughout the world, and that's a great thing.@realDonaldTrump”)
+
 ![](https://github.com/saijaswanthgattidi/deeplearningicp5/blob/master/icp5/screenshots/question1/1.png)
 
 ![](https://github.com/saijaswanthgattidi/deeplearningicp5/blob/master/icp5/screenshots/question1/1.png)
