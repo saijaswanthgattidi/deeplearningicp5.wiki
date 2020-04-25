@@ -30,7 +30,7 @@ Apply GridSearchCV on the source code provided in the class
 
 Apply the code on spam data set availablein thesourcecode (text classification on the spam.csvdata set)
 
-![](https://github.com/saijaswanthgattidi/deeplearningicp5/blob/master/icp5/screenshots/question2/1.png)
+![](https://github.com/saijaswanthgattidi/deeplearningicp5/blob/master/icp5/screenshots/question3/1.png)
 
-![](https://github.com/saijaswanthgattidi/deeplearningicp5/blob/master/icp5/screenshots/question2/2.png)
+![](https://github.com/saijaswanthgattidi/deeplearningicp5/blob/master/icp5/screenshots/question3/2.png)
  
